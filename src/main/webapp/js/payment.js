@@ -87,14 +87,14 @@ function continuePayment() {
 
         bank = "State Bank of India";
         qr = "images/sbi.jpeg";
-        upi = "jayhelp@ybl";
+      
 
     }
     else if (amount < 2000) {
 
         bank = "ICICI Bank";
         qr = "images/icici.jpeg";
-        upi = "jayicicib@ybl";
+        
 
     }
     else {
